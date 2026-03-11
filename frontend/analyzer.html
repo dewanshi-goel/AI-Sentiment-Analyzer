@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sentiment Analyzer</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script defer src="script.js"></script>
+    
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; }
+        textarea { width: 100%; height: 100px; }
+        button { margin-top: 10px; padding: 10px 20px; }
+        #result { margin-top: 20px; font-size: 1.2em; }
+    </style>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class = "container">
+        <h1>AI Sentiment Analyzer</h1>
+        <textarea id="text-input" placeholder="Type a sentence to analyze sentiment..."></textarea>
+        <div class="examples">
+            <p>Try an example:</p>
+            <button onclick="fillExample('I absolutely love this product, it is amazing!')">😊 Positive</button>
+            <button onclick="fillExample('This is the worst service I have ever experienced.')">😡 Negative</button>
+            <button onclick="fillExample('The product works as expected, nothing special.')">😐 Neutral</button>
+        </div>
+        <br>
+        <button onclick="analyzeSentiment()">Analyze Sentiment</button>
+
+        <div id="result"></div>
+
+        <canvas id="sentimentChart"></canvas>
+    </div>
+</body>
+</html>
