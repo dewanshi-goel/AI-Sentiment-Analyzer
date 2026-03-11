@@ -92,5 +92,5 @@ Neutral
 
 ## Author
 
-Dewanshi Goel
+Dewanshi Goel | 
 B.Tech Computer Science
